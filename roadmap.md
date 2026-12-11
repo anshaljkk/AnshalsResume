@@ -1,6 +1,4 @@
-# Storefront cleanup
+# Portfolio conversion
 
-- [x] Remove fake routes and page files
-- [x] Clean desktop/mobile navigation and footer links
-- [x] Remove fake policy content from product pages
-- [x] Verify remaining storefront routes and responsive navigation
+- [x] Replace store with Ansh Chauhan's single-page portfolio
+- [ ] Real per-project links (waiting on URLs from Ansh; cards link to GitHub profile for now)
