@@ -28,7 +28,7 @@ const Hero = () => (
 
       <div className="border-l-[6px] border-foreground pl-6 mb-10 max-w-2xl">
         <p className="text-base md:text-xl font-mono leading-relaxed">
-          <span className="bg-peach px-1">Final-year student interested in computer engineering, consulting, strategy and analytics.</span>{" "}
+          <span className="bg-peach px-1">Final year student interested in computer engineering, consulting, strategy and analytics.</span>{" "}
           I enjoy solving problems with both data and technology.
         </p>
       </div>

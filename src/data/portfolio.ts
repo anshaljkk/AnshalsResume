@@ -10,10 +10,10 @@ export const navSections = [
 ];
 
 export const projects = [
-  { title: "Elections Decoded", description: "Data-driven electoral analysis dashboard.", badge: "1st Place – Data Dash, IIM Shillong", color: "bg-mint" },
+  { title: "Elections Decoded", description: "Data driven electoral analysis dashboard.", badge: "1st Place – Data Dash, IIM Shillong", color: "bg-mint" },
   { title: "Atlas", description: "Browser extension that detects misinformation using NLP.", color: "bg-peach" },
-  { title: "SpeakSpace", description: "Voice-note-based workflow automation using prompt-driven APIs.", color: "bg-lavender" },
-  { title: "Linux System Telemetry Monitor", description: "Python, Linux and Arduino-based real-time monitoring.", color: "bg-lemon" },
+  { title: "SpeakSpace", description: "Voice note based workflow automation using prompt driven APIs.", color: "bg-lavender" },
+  { title: "Linux System Telemetry Monitor", description: "Python, Linux and Arduino based real time monitoring.", color: "bg-lemon" },
   { title: "Demoscene", description: "Procedural 3D renderer in C++ under 4KB.", color: "bg-mint" },
 ];
 

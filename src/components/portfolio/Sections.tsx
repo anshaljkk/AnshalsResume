@@ -19,7 +19,7 @@ export const About = () => (
         <p className="text-lg md:text-2xl leading-relaxed">
           I'm a <span className="bg-lemon px-1">technology and business student</span> at St. Xavier's College, Mumbai,
           with experience in <span className="bg-mint px-1">development</span>,{" "}
-          <span className="bg-peach px-1">data-driven case competitions</span> and{" "}
+          <span className="bg-peach px-1">data driven case competitions</span> and{" "}
           <span className="bg-lavender px-1">event management</span>.
         </p>
       </motion.div>
